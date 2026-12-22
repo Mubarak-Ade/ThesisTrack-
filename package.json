@@ -22,6 +22,7 @@
     "db:push": "pnpm --filter @thesistrack/api db:push",
     "db:drift": "pnpm --filter @thesistrack/api db:drift",
     "db:studio": "pnpm --filter @thesistrack/api db:studio",
-    "seed:workflows": "pnpm --filter @thesistrack/api seed:workflows"
+    "seed:workflows": "pnpm --filter @thesistrack/api seed:workflows",
+    "seed:demo": "pnpm --filter @thesistrack/api seed:demo"
   }
 }

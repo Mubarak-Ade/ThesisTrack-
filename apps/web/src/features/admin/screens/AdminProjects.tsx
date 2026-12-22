@@ -162,7 +162,7 @@ export default function AdminProjects() {
             icon={<FolderGit2 className="size-5" />}
             eyebrow="Nothing here yet"
             title={status === 'all' ? 'No projects yet' : `No ${status} projects`}
-            description="Projects appear once a proposal is approved (§5.4) or an admin creates one."
+            description="Projects appear once a proposal is approved or an admin creates one."
           />
         ) : (
           <Card>

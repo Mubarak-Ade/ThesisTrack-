@@ -10,6 +10,7 @@
     "seed:templates": "tsx src/scripts/seed-milestone-templates.ts",
     "seed:departments": "tsx src/scripts/seed-departments.ts",
     "seed:workflows": "tsx src/scripts/seed-workflows.ts",
+    "seed:demo": "tsx src/scripts/seed-demo.ts",
     "migrate:coordinator": "tsx src/scripts/migrate-coordinator-role.ts",
     "migrate:library": "tsx src/scripts/migrate-project-library.ts",
     "authz:selftest": "tsx src/scripts/authz-selftest.ts",

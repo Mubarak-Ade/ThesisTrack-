@@ -18,7 +18,9 @@ interface TopbarProps {
 }
 
 export default function Topbar({ onOpenMenu }: TopbarProps) {
-  const role = useAuthStore((s) => s.user?.role);
+  const user = useAuthStore((s) => s.user);
+  const role = user?.role;
+  const department = 'Department of Software Engineering'; // TODO: real department from GET /users/me (task 10.4).
   // Real badge (task 10.4): unread count from GET /notifications/unread-count.
   const unread = useUnreadCount().data ?? 0;
 
@@ -72,7 +74,7 @@ export default function Topbar({ onOpenMenu }: TopbarProps) {
           <p className="truncate text-[11px] font-bold uppercase tracking-widest text-primary">
             {role ? (ROLE_LABELS[role] ?? role.toUpperCase()) : 'USER'} SESSION
           </p>
-          <p className="truncate text-xs text-muted-foreground">Department of Informatics</p>
+          <p className="truncate text-xs text-muted-foreground">{department}</p>
         </div>
       </div>
     </header>

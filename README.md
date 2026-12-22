@@ -47,6 +47,7 @@ pnpm dev
 - `pnpm seed:admin` - Create/reuse the first administrator (in `apps/api`)
 - `pnpm seed:workflows` - Seed the default workflows
 - `pnpm seed:templates` - Seed default milestone templates
+- `pnpm seed:demo` - Seed a comprehensive, idempotent demo dataset covering every role, status and workflow for end-to-end testing. Prints demo credentials (default password `DemoPass123!`) plus the invited account's activation token/URL; set `DEMO_PASSWORD` to override the password or `DEMO_SEED_OUT=/path/file.json` to save the summary. Re-running only replaces demo-owned rows (`@demo.thesistrack.local`) and leaves other data untouched.
 
 ### Testing
 

@@ -36,7 +36,7 @@ export function errorHandler(
   res.status(500).json(body);
 }
 
-interface BodyParserError extends SyntaxError {
+interface BodyParserError extends Error {
   type?: string;
 }
 
@@ -77,5 +77,5 @@ function normalizeError(err: unknown): AppError | undefined {
 }
 
 function isBodyParserError(err: unknown): err is BodyParserError {
-  return err instanceof SyntaxError && 'type' in err;
+  return err instanceof Error && 'type' in err && typeof (err as BodyParserError).type === 'string';
 }

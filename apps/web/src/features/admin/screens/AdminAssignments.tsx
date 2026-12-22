@@ -271,8 +271,8 @@ export default function AdminAssignments() {
             Supervisor Assignments
           </h1>
           <p className="mt-1.5 max-w-2xl text-sm text-muted-foreground">
-            Flow C (§5.3): assign, change or end a student&apos;s supervisor. Each student has
-            at most one active supervisor; history is never deleted (I12/I13).
+            assign, change or end a student&apos;s supervisor. Each student has
+            at most one active supervisor; history is never deleted.
           </p>
           <p className="mt-1 text-xs font-medium text-muted-foreground">
             Scope: {isCoordinator ? (session?.department?.name ?? 'Your department') : 'All departments'}

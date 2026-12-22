@@ -264,8 +264,8 @@ export default function WorkflowList() {
             Academic Workflows
           </h1>
           <p className="mt-1.5 max-w-2xl text-sm text-muted-foreground">
-            The Coordinator defines the process (§3.4): stages a project passes through, one
-            active workflow per program (FR-CW-08), and the flagged default ADR-16 falls back
+            The Coordinator defines the process: stages a project passes through, one
+            active workflow per program, and the flagged default falls back
             to.
           </p>
         </div>
